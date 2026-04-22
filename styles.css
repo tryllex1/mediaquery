@@ -1,0 +1,124 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+img{
+  width: 30%;
+  margin: 40px;
+  border: 2px solid blue;
+  border-radius: 10px;
+}
+
+header, footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+  font-size: 32px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+.alignExemplo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.alignExemplo div {
+  background: blue;
+  color: white;
+  padding: 20px;
+}
+
+.corExemplo {
+  background: green;
+  color: white;
+  padding: 20px;
+}
+
+.imagemExemplo{
+  background-image: url("img/paisagem.jpg");
+  background-size: 100%;
+  background-position: center;
+  padding: 300px;
+  border-radius: 20px;
+}
+
+td{
+  padding: 20px;
+  border: 3px solid black;
+  font-size: 26px;
+  font-weight: bolder;
+}
+
+/* MediaQuery */
+@media (min-width: 768px) {
+  .alignExemplo {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 768px) {
+  .corExemplo{
+    background: purple;
+  }
+}
+
+@media (min-width: 1024px) {
+  .corExemplo {
+    background: red;
+  }
+}
+
+@media (orientation: portrait){
+  .imagemExemplo{
+    background-image: url("img/monalisa.jpg");
+    background-size: 100%;
+    background-position: top;
+    padding: 180px;
+    border-radius: 20px;
+  }
+}
+
+@media print{
+  header, footer{
+    color: red;
+  }
+}
+
+@media (pointer: coarse){
+  .ponteiroExemplo1{
+    background-color: transparent;
+    color: black;
+  }
+
+  .ponteiroExemplo2{
+    background-color: black;
+    color: white;
+  }
+}
+
+@media (pointer: fine){
+  .ponteiroExemplo1{
+    background-color: black;
+    color: white;
+  }
+
+  .ponteiroExemplo2{
+    background-color: transparent;
+    color: black;
+  }
+}
